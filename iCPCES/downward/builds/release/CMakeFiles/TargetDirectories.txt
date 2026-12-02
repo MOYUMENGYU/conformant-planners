@@ -1,0 +1,6 @@
+/home/moyu/planner-test/Planner/ICPCES-2023-main/downward/builds/release/CMakeFiles/translate.dir
+/home/moyu/planner-test/Planner/ICPCES-2023-main/downward/builds/release/CMakeFiles/edit_cache.dir
+/home/moyu/planner-test/Planner/ICPCES-2023-main/downward/builds/release/CMakeFiles/rebuild_cache.dir
+/home/moyu/planner-test/Planner/ICPCES-2023-main/downward/builds/release/search/CMakeFiles/downward.dir
+/home/moyu/planner-test/Planner/ICPCES-2023-main/downward/builds/release/search/CMakeFiles/edit_cache.dir
+/home/moyu/planner-test/Planner/ICPCES-2023-main/downward/builds/release/search/CMakeFiles/rebuild_cache.dir

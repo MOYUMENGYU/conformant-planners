@@ -1,0 +1,27 @@
+Problem file: /home/moyu/planner-test/Planner/T1-executables-32-bits/T1/T1-Benchmark-succes/blocks/b2.pddl
+Domain file: /home/moyu/planner-test/Planner/T1-executables-32-bits/T1/T1-Benchmark-succes/blocks/domain.pddl
+Working directory: /home/moyu/planner-test/Planner/t0-planner/translator/translator
+Translation:t0
+classical_planner_failed
+solving_time:0.0
+PLAN_LENGTH:5
+old-Actions: 8
+old-Atoms: 13
+old-cond-effects: 16
+old-condicionales: 36
+KP-NActions: 10
+KP-NAtoms: 343
+KP-Ncond-effects: 174
+KP-Numero_lit_en_efectos_condicionales: 506
+old-Actions: 8
+old-Atoms: 13
+old-cond-effects: 16
+old-condicionales: 36
+KP-NActions: 11
+KP-NAtoms: 104
+KP-Ncond-effects: 72
+KP-Numero_lit_en_efectos_condicionales: 220
+translation_time:0.087958
+
+
+TOTAL_TIME:0.087958

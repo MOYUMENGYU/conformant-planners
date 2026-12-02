@@ -1,0 +1,18 @@
+Problem file: p3.pddl
+Domain file: domain.pddl
+Working directory: /home/moyu/planner-test/Planner/t0-planner/translator/translator
+Translation:t0
+solving_time:0.021386
+PLAN_LENGTH:30
+old-Actions: 18
+old-Atoms: 20
+old-cond-effects: 36
+old-condicionales: 84
+KP-NActions: 22
+KP-NAtoms: 715
+KP-Ncond-effects: 451
+KP-Numero_lit_en_efectos_condicionales: 1920
+translation_time:0.18256
+
+
+TOTAL_TIME:0.203946

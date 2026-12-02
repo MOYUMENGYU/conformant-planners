@@ -1,0 +1,4 @@
+(UNSTACK A B)
+(PUT-DOWN A)
+(PICK-UP B)
+(STACK B A)

@@ -1,0 +1,11 @@
+(define (problem b2)(:domain blocks)(:objects
+  a - block
+  b - block
+)
+(:init
+  (ontable b)
+  (clear a)
+  (on a b)
+  (handempty )
+)
+(:goal (and (ontable a) (on b a) ) ))

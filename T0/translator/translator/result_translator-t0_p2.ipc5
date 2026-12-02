@@ -1,0 +1,5 @@
+0
+%%
+5 (UNSTACK A B) (PUT-DOWN B) (PUT-DOWN A) (PICK-UP B) (STACK B A)
+%%
+linear 5 0 1 2 3 4

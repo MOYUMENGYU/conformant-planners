@@ -1,0 +1,29 @@
+Problem file: p2.pddl
+Domain file: domain.pddl
+Working directory: /home/moyu/planner-test/Planner/t0-planner/translator/translator
+Translation:t0
+classical_planner_failed
+solving_time:0.002366
+PLAN_LENGTH:5
+old-Actions: 8
+old-Atoms: 13
+old-cond-effects: 16
+old-condicionales: 36
+KP-NActions: 10
+KP-NAtoms: 343
+KP-Ncond-effects: 174
+KP-Numero_lit_en_efectos_condicionales: 506
+old-Actions: 8
+old-Atoms: 13
+old-cond-effects: 16
+old-condicionales: 36
+KP-NActions: 11
+KP-NAtoms: 104
+KP-Ncond-effects: 72
+KP-Numero_lit_en_efectos_condicionales: 220
+translation_time:0.032864
+
+CLASSICAL-OK:YES
+VALID:NO
+
+TOTAL_TIME:0.03523
